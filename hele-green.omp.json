@@ -19,7 +19,11 @@
           "style": "plain",
           "template": "{{ .Path }} ",
           "foreground": "#00AA00",
-          "background": "transparent"
+          "background": "transparent",
+          "options":{
+              "folder_separator_icon": "/",
+              "style": "agnoster_short"
+          }
         },
         {
           "type": "git",
